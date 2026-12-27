@@ -1,23 +1,27 @@
-<h4>
-  Hey There
-</h4>
+## Hey there, I'm Shahood Sajid 👋
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
+I'm a **Backend AI Engineer** helping founders and teams build
+production-ready AI applications.
 
-- I'm a dedicated AI/ML Engineer helping clients generate value through AI solutions.
-- I'm open to freelance work in Data Science, Machine Learning, Deep Learning and Generative AI. You can contact me on LinkedIn or Upwork
+- 🤖 AI Agents, RAG, and LLM-powered applications
+- ⚙️ Python Backend Engineering and REST APIs
+- 🤝 Open to freelance projects and AI collaborations
 
+** Most of my production, professional, and client projects are hosted in private repositories. My GitHub contribution graph reflects my ongoing development activity.
 
+### Connect with me
 
-Connect with me: 
-<div id="badges" align="center">
+<div align="center">
+  <a href="https://shahoodsajid.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge" alt="Portfolio"/>
+  </a>
   <a href="https://www.linkedin.com/in/shahood-sajid-22b0b5212/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://medium.com/@shahood.sajid">
-    <img src="https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium&logoColor=white" alt="Medium Badge"/>
+    <img src="https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
   </a>
   <a href="https://www.upwork.com/freelancers/~011236745cc3e72241">
-    <img src="https://img.shields.io/badge/Upwork-brightgreen?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Badge"/>
+    <img src="https://img.shields.io/badge/Upwork-brightgreen?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/>
   </a>
 </div>
