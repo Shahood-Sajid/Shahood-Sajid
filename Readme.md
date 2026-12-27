@@ -7,7 +7,7 @@ production-ready AI applications.
 - ⚙️ Python Backend Engineering and REST APIs
 - 🤝 Open to freelance projects and AI collaborations
 
-** Most of my production, professional, and client projects are hosted in private repositories. My GitHub contribution graph reflects my ongoing development activity.
+** Most of my production, professional, and client projects are hosted in private repositories. My GitHub contribution graph reflects my ongoing development activity.**
 
 ### Connect with me
 
